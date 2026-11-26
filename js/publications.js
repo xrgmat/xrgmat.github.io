@@ -143,10 +143,11 @@ const publications = [
   {
     authors: "J. de Lucas, X. Rivas, T. Sobczak",
     title:   "Foundations on <em>k</em>-contact geometry",
-    venue:   "Preprint",
-    year:    2024,
-    status:  "preprint",
-    arxiv:   "2409.11001"
+    venue:   "J. Phys. A: Math. Theor.",
+    year:    2026,
+    status:  "published",
+    arxiv:   "2409.11001",
+    doi:     "10.1088/1751-8121/aec702"
   },
   {
     authors: "M. de León, J. Gaset, M. C. Muñoz-Lecanda, X. Rivas, N. Román-Roy",
